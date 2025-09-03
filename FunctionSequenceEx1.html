@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 1 Callback Function</title>
+</head>
+<body>
+    <p>The result of the calculation is:</p>
+<p id="demo"></p>
+
+<script>
+function myDisplayer(some) {
+  document.getElementById("demo").innerHTML = some;
+}
+
+function myCalculator(num1, num2, myCallback) {
+  let sum = num1 + num2;
+  return sum;
+ myCallback (sum);
+}
+
+myCalculator(9, 4, myDisplayer);
+
+function myALertCallBack() {
+ alert ("Callback has been called, Love!");
+
+}
+
+setInterval(myALertCallBack, 5000);
+
+let result = myCalculator(9, 4);
+myDisplayer(result);
+</script>  
+</body>
+</html>
